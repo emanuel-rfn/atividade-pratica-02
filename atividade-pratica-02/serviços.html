@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços</title>
+    <style>
+        .cards-serviços {
+            margin: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            text-align: center;
+            h1{color: rgb(255, 217, 0);}
+        }
+        
+        .cards {
+            text-align: center;
+            background-color: gray;
+            max-width: 200px;
+            padding: 15px;
+            border-radius: 14px;
+            box-shadow: 4px 6px;
+        }
+        
+        .tabela-preços {
+            margin: 100px;
+            text-align: center;
+            justify-items: center;
+            table, th, td {
+                padding: 5px;
+                border: 1px solid black;
+            }
+            a{
+                color: black;
+            }
+        }
+
+    </style>
+</head>
+<body style="margin: 0px; font-family: sans-serif; flex-wrap: wrap;">
+    <header>
+        <div style="display: flex; align-items: center; padding: 15px; background-color: rgb(18, 18, 18);">
+            <img src="imgs/TechNova.png" alt="TechNova" width="110" style="user-select: none;">
+            <nav style="display: flex; gap: 60px; justify-content: center; font-size: 14px; flex-grow: 1">
+                <a href="index.html" style="text-decoration: none; color: white;">Início</a>
+                <a href="serviços.html" style="text-decoration: none; color: rgb(255, 217, 0)">Serviços</a>
+                <a href="contato.html" style="text-decoration: none; color: white;">Contato</a>
+            </nav>
+        </div>
+    </header>
+    <section>
+        <div>
+            <h1 class="cards-serviços">Nossos serviços</h1>
+        </div>
+        <div class="cards-serviços">
+            <div class="cards">
+                <h3>
+                    Desenvolvimento de Softwares
+                </h3>
+                <p>
+                    Sistemas e ferramentas sob medida para transformar os processos e resultados do seu negócio.
+                </p>
+           </div>
+
+           <div class="cards">
+                <h3>
+                    Cibersegurança
+                </h3>
+                <p>
+                    Proteção ativa e estratégica contra ameaças digitais, garantindo a integridade dos seus dados e a continuidade da sua operação.
+                </p>
+           </div>
+
+           <div class="cards">
+                <h3>
+                    Bancos de dados
+                </h3>
+                <p>
+                    Criação e migração de bancos de dados, com segurança e integridade.
+                </p>
+           </div>
+
+           <div class="cards">
+                <h3>
+                    Consultoria
+                </h3>          
+                <p>
+                    Orientação especializada na escolha de tecnologias e estratégias para o seu negócio.
+                </p>  
+           </div>
+        </div>
+
+         <div class="tabela-preços">
+                <h2>Tabela de preços</h2>
+                <table>
+                    <tr>
+                        <th>
+                            Serviço
+                        </th>
+                        <th>
+                            Descrição
+                        </th>
+                        <th>
+                            Preço</th>
+                    </tr>
+                    <tr>
+                        <td>
+                            Desenvolvimento de Software
+                        </td>
+                        <td>
+                            Sistemas e ferramentas sob medida.
+                        </td>
+                        <td>
+                            Projetos a partir de R$15.000,00
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                           Cibersegurança
+                        </td>
+                        <td>
+                            Proteção ativa e estratégica contra ameaças digitais.
+                        </td>
+                        <td>
+                            Auditorias a partir de R$12.000,00
+                        </td>
+                    </tr>
+                     <tr>
+                        <td>
+                           Banco de dados
+                        </td>
+                        <td>
+                            Construção e migração segura de bancos de dados.
+                        </td>
+                        <td>
+                            Projetos à partir de R$8.000,00
+                        </td>
+                    </tr>
+                     <tr>
+                        <td>
+                            Consultoria
+                        </td>
+                        <td>
+                            Orientação especializada na escolha de tecnologias e estratégias.
+                        </td>
+                        <td>
+                            R$250,00 hora
+                        </td>
+                    </tr>
+                </table>
+                <h3>
+                    Deseja contratar nossos serviços? <a href="contato.html">Fale conosco</a>.
+                </h3>
+        </div>
+    </section>
+</body>
+</html>

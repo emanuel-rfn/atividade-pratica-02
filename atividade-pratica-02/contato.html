@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Contato</title>
+</head>
+<body style="margin: 0px; font-family: sans-serif;">
+    <header>
+        <div style="display: flex; align-items: center; padding: 15px; background-color: rgb(18, 18, 18);">
+            <img src="imgs/TechNova.png" alt="TechNova" width="110" style="user-select: none;">
+            <nav style="display: flex; gap: 60px; justify-content: center; font-size: 14px; flex-grow: 1">
+                <a href="index.html" style="text-decoration: none; color: white;">Início</a>
+                <a href="serviços.html" style="text-decoration: none; color: white;">Serviços</a>
+                <a href="contato.html" style="text-decoration: none; color: rgb(255, 217, 0);">Contato</a>
+            </nav>
+        </div>
+    </header>
+<section>
+    <div class="sobre">
+        <p>
+            A TechNova é uma empresa especializada em soluções digitais, trabalhamos na transformação do ecossistema digital da sua empresa, oferecemos serviços de desenvolvimento
+            de softwares e ferramentas que transformam seus processos e resultados, proteção contra ameaças digitais, garantindo a segurança e funcionalidade de sua operação, construção e
+            migração de bancos de dados, além de consultorias especializadas.
+        </p>
+    </div>
+    <div>
+        <form class="contato">
+            <h1 id="titulo">Fale com a gente</h1>
+            <fieldset>
+                <div class="campo" id="div-nome">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="name" name="nome" required>
+                </div>
+
+                <div class="campo" id="div-sobrenome">
+                    <label for="sobrenome">Sobrenome</label>
+                    <input type="text" name="sobrenome" id="sobrenome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-Mail</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="serviço">Tipo de serviço</label>
+                    <select name="serviço" id="serviço" required>
+                        <option value="" disabled selected>Selecione</option>
+                        <option value="Desenvolvimento de software">Desenvolvimento de Software</option>
+                        <option value="Cibersegurança">Cibersegurança</option>
+                        <option value="Banco de dados">Banco de dados</option>
+                        <option value="Consultoria">Consultoria</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea name="mensagem" id="mensagem" required></textarea>
+                </div>
+
+                <div class="campo">
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpar</button>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+</section>
+</body>
+</html>
